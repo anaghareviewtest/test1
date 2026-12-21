@@ -41,6 +41,9 @@ def calculate_discount(price, discount):
 
 def addition(a, b):
     return a + b
+def subtraction(a, b):
+    return a - b
+    
 
 
 print("Addition:", add(10, 5))
